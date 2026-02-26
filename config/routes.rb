@@ -1,4 +1,13 @@
 Rails.application.routes.draw do
+  # 7 RESTful routes:
+    # get index, 
+    # get show, 
+    # get new, 
+    # post create, 
+    # get edit, 
+    # patch update, 
+    # delete destroy
+  
   resources "companies"
   resources "contacts"
   resources "activities"
